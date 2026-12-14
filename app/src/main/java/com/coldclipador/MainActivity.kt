@@ -445,4 +445,4 @@ class RecorderService : Service() {
                 while (i < vs.size || j < al.size) {
                     val takeVideo = j >= al.size || (i < vs.size && vs[i].pts <= al[j].pts)
                     val smp = if (takeVideo) vs[i++] else al[j++]
-                    bi.set(0, smp.data.size, max(0L, smp.pts - t
+                    bi.set(0, smp.data.size, max(0L, smp.pts - t0), smp.flags)
