@@ -40,7 +40,6 @@ import android.view.WindowManager
 import android.widget.ImageView
 import android.widget.TextView
 import android.widget.Toast
-import com.coldclipador.R
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
 import java.text.SimpleDateFormat
@@ -471,7 +470,7 @@ class RecorderService : Service() {
         val size = (48 * resources.displayMetrics.density).toInt()
 
         val btn = ImageView(this)
-        btn.setImageResource(R.mipmap.ic_launcher)
+        btn.setImageResource(android.R.drawable.ic_menu_camera)
         btn.scaleType = ImageView.ScaleType.FIT_CENTER
         btn.alpha = 0.85f
 
